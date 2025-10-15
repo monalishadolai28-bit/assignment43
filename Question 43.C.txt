@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main() {
+    float weight, charge;
+
+    // Input
+    printf("Enter the weight of the parcel (in kg): ");
+    scanf("%f", &weight);
+
+    // Conditions for charge calculation
+    if (weight <= 10) {
+        charge = weight * 30;
+    } else if (weight <= 20) {
+        charge = weight * 20;
+    } else {
+        charge = weight * 15;
+    }
+
+    // Output
+    printf("Total charge for the parcel is: Rs %.2f\n", charge);
+
+    return 0;
+}
+
